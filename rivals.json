@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-20T23:52:28.991668+00:00",
-  "last_completed_gw": 10,
+  "last_updated": "2026-12-17T17:11:07.388514+00:00",
+  "last_completed_gw": 15,
   "leagues": [
     {
       "name": "Ferrets play FPL",
@@ -8,49 +8,49 @@
       "entries": [
         {
           "rank": 1,
-          "manager": "Ash Pattni",
-          "team_name": "Gabagool FC",
-          "total_points": 626,
-          "gw_points": 80,
-          "is_me": false,
-          "squad": {
-            "captain": "Konsa",
-            "xi": [
-              "Kinsky",
-              "Konsa",
-              "Silva",
-              "Calafiori",
-              "Vuskovic",
-              "Tavernier",
-              "Palmer",
-              "Rogers",
-              "Manzambi",
-              "Haaland",
-              "N.Jackson"
-            ]
-          }
-        },
-        {
-          "rank": 2,
           "manager": "Mandeep Thandi",
           "team_name": "Thandi FC",
-          "total_points": 619,
+          "total_points": 877,
           "gw_points": 55,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Raya",
-              "Calafiori",
+              "Gabriel",
+              "Egan",
               "De Cuyper",
-              "Gu\u00e9hi",
-              "Mbeumo",
+              "Wirtz",
               "Rogers",
-              "Gro\u00df",
               "Barnes",
-              "Evanilson",
+              "Gro\u00df",
               "Haaland",
-              "Isak"
+              "Isak",
+              "Evanilson"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "manager": "Ash Pattni",
+          "team_name": "Gabagool FC",
+          "total_points": 876,
+          "gw_points": 81,
+          "is_me": false,
+          "squad": {
+            "captain": "Konsa",
+            "xi": [
+              "Kinsky",
+              "Vuskovic",
+              "Silva",
+              "Calafiori",
+              "Muharemovi\u0107",
+              "Palmer",
+              "Tavernier",
+              "Manzambi",
+              "Rogers",
+              "Haaland",
+              "N.Jackson"
             ]
           }
         },
@@ -58,23 +58,23 @@
           "rank": 3,
           "manager": "Daivik Sicotra",
           "team_name": "SquirtleSquad",
-          "total_points": 606,
-          "gw_points": 52,
+          "total_points": 859,
+          "gw_points": 51,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Raya",
-              "Maguire",
+              "Davis",
               "Gabriel",
-              "Gu\u00e9hi",
-              "Konsa",
-              "Gro\u00df",
+              "Ajayi",
+              "Maguire",
               "Palmer",
               "Tavernier",
-              "Cherki",
-              "Calvert-Lewin",
-              "Haaland"
+              "B.Fernandes",
+              "Gro\u00df",
+              "Haaland",
+              "Calvert-Lewin"
             ]
           }
         },
@@ -82,22 +82,22 @@
           "rank": 4,
           "manager": "Akash Mehta",
           "team_name": "A Team",
-          "total_points": 487,
-          "gw_points": 59,
+          "total_points": 764,
+          "gw_points": 56,
           "is_me": true,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Raya",
-              "Bogle",
-              "Konsa",
+              "Ajayi",
               "De Cuyper",
-              "Henderson",
+              "Bogle",
+              "Mbeumo",
               "B.Fernandes",
               "Gro\u00df",
-              "Mbeumo",
               "Rudoni",
               "Haaland",
+              "Barry",
               "Calvert-Lewin"
             ]
           }
@@ -112,23 +112,23 @@
           "rank": 1,
           "manager": "Kush Patel",
           "team_name": "los santos customs",
-          "total_points": 690,
-          "gw_points": 54,
+          "total_points": 954,
+          "gw_points": 69,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Verbruggen",
-              "Konsa",
-              "Van Hecke",
+              "Muharemovi\u0107",
               "Calafiori",
               "De Cuyper",
-              "Silva",
-              "Palmer",
+              "Gibbs-White",
+              "Wirtz",
               "Gro\u00df",
-              "Tavernier",
+              "Barnes",
               "Calvert-Lewin",
-              "Haaland"
+              "Haaland",
+              "N.Jackson"
             ]
           }
         },
@@ -136,47 +136,47 @@
           "rank": 2,
           "manager": "Seema Shah",
           "team_name": "Seema's Team",
-          "total_points": 683,
-          "gw_points": 64,
+          "total_points": 894,
+          "gw_points": 45,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
-              "Verbruggen",
+              "Kinsky",
+              "Thomas",
+              "Vuskovic",
               "De Cuyper",
-              "Calafiori",
-              "Konsa",
-              "Manzambi",
-              "Rogers",
-              "Schade",
-              "Gomez",
-              "Cherki",
+              "Barnes",
+              "Gibbs-White",
+              "B.Fernandes",
+              "Wirtz",
               "Haaland",
-              "N.Jackson"
+              "Thiago",
+              "Mateta"
             ]
           }
         },
         {
           "rank": 3,
-          "manager": "Jignesh Patel",
-          "team_name": "Change Name",
-          "total_points": 591,
-          "gw_points": 64,
+          "manager": "Chirag Patel",
+          "team_name": "Gada Rovers",
+          "total_points": 837,
+          "gw_points": 82,
           "is_me": false,
           "squad": {
-            "captain": "Isak",
+            "captain": "Haaland",
             "xi": [
-              "Raya",
-              "De Cuyper",
-              "Calafiori",
-              "Konsa",
-              "Tavernier",
+              "Kelleher",
+              "Affengruber",
+              "N.Williams",
+              "Egan",
+              "Gro\u00df",
+              "Szoboszlai",
               "Rogers",
-              "Mbeumo",
-              "Manzambi",
+              "Wirtz",
+              "Calvert-Lewin",
               "N.Jackson",
-              "Kostoulas",
-              "Isak"
+              "Haaland"
             ]
           }
         },
@@ -184,23 +184,23 @@
           "rank": 4,
           "manager": "Maanika Shah",
           "team_name": "Gameofthrowins",
-          "total_points": 566,
-          "gw_points": 75,
+          "total_points": 798,
+          "gw_points": 53,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Raya",
-              "Calafiori",
-              "Gvardiol",
+              "Van Hecke",
               "De Cuyper",
-              "B.Fernandes",
+              "Silva",
+              "Szoboszlai",
               "\u00d8degaard",
-              "E.Le F\u00e9e",
+              "B.Fernandes",
               "Gro\u00df",
               "Haaland",
-              "Gonzalo",
-              "Evanilson"
+              "Evanilson",
+              "Calvert-Lewin"
             ]
           }
         },
@@ -208,8 +208,8 @@
           "rank": 5,
           "manager": "Aasav Patel",
           "team_name": "to cook or not cook",
-          "total_points": 558,
-          "gw_points": 53,
+          "total_points": 786,
+          "gw_points": 56,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
@@ -217,14 +217,14 @@
               "Raya",
               "Calafiori",
               "Hall",
+              "Shaw",
+              "Thomas",
               "Diop",
-              "Slater",
               "Mbeumo",
               "B.Fernandes",
               "Szoboszlai",
               "\u00d8degaard",
-              "Haaland",
-              "Jo\u00e3o Pedro"
+              "Haaland"
             ]
           }
         },
@@ -232,21 +232,21 @@
           "rank": 6,
           "manager": "Hiren Patel",
           "team_name": "\u00d8degaardians",
-          "total_points": 555,
-          "gw_points": 56,
+          "total_points": 773,
+          "gw_points": 52,
           "is_me": false,
           "squad": {
-            "captain": "Rogers",
+            "captain": "Haaland",
             "xi": [
               "Verbruggen",
               "Gabriel",
-              "Mitchell",
+              "Shaw",
               "Truffert",
               "Gro\u00df",
               "Tavernier",
               "\u00d8degaard",
-              "Tonali",
-              "Rogers",
+              "Wirtz",
+              "Barnes",
               "Haaland",
               "Isak"
             ]
@@ -254,72 +254,72 @@
         },
         {
           "rank": 7,
-          "manager": "Chirag Patel",
-          "team_name": "Gada Rovers",
-          "total_points": 552,
-          "gw_points": 52,
+          "manager": "Jignesh Patel",
+          "team_name": "Change Name",
+          "total_points": 769,
+          "gw_points": 64,
           "is_me": false,
           "squad": {
-            "captain": "Haaland",
+            "captain": "B.Fernandes",
             "xi": [
-              "Lammens",
-              "Affengruber",
-              "Hall",
-              "Dunk",
-              "Gro\u00df",
-              "Mbeumo",
-              "Rogers",
-              "Wirtz",
-              "Szoboszlai",
-              "Calvert-Lewin",
-              "Haaland"
+              "Raya",
+              "Calafiori",
+              "De Cuyper",
+              "O'Nien",
+              "B.Fernandes",
+              "Manzambi",
+              "Enzo",
+              "Tavernier",
+              "N.Jackson",
+              "Isak",
+              "Evanilson"
             ]
           }
         },
         {
           "rank": 8,
-          "manager": "Hemali Shah",
-          "team_name": "Hemali's Heroes",
-          "total_points": 549,
-          "gw_points": 51,
-          "is_me": false,
+          "manager": "Akash Mehta",
+          "team_name": "A Team",
+          "total_points": 764,
+          "gw_points": 56,
+          "is_me": true,
           "squad": {
             "captain": "Haaland",
             "xi": [
-              "Verbruggen",
-              "Bogle",
-              "Tarkowski",
+              "Raya",
+              "Ajayi",
               "De Cuyper",
-              "Giles",
-              "Hall",
-              "Palmer",
-              "Cherki",
-              "Gomez",
-              "Emersonn",
-              "Haaland"
+              "Bogle",
+              "Mbeumo",
+              "B.Fernandes",
+              "Gro\u00df",
+              "Rudoni",
+              "Haaland",
+              "Barry",
+              "Calvert-Lewin"
             ]
           }
         },
         {
           "rank": 9,
-          "manager": "Binoy Shah",
-          "team_name": "COYS",
-          "total_points": 495,
-          "gw_points": 63,
+          "manager": "Hemali Shah",
+          "team_name": "Hemali's Heroes",
+          "total_points": 752,
+          "gw_points": 48,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Verbruggen",
-              "Tarkowski",
-              "Calafiori",
-              "Konsa",
-              "Ndiaye",
-              "Gro\u00df",
-              "Ayari",
-              "Rogers",
-              "N.Jackson",
-              "Evanilson",
+              "De Cuyper",
+              "Hill",
+              "Bogle",
+              "Palmer",
+              "Wirtz",
+              "Barnes",
+              "Cherki",
+              "Tavernier",
+              "Muniz",
               "Haaland"
             ]
           }
@@ -328,8 +328,8 @@
           "rank": 10,
           "manager": "Paraag Gudka",
           "team_name": "Only Way is Up",
-          "total_points": 490,
-          "gw_points": 55,
+          "total_points": 750,
+          "gw_points": 59,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
@@ -338,11 +338,11 @@
               "Calafiori",
               "De Cuyper",
               "Ajayi",
+              "Justin",
               "Palmer",
               "Szoboszlai",
-              "Elanga",
-              "Cherki",
               "Gro\u00df",
+              "Cherki",
               "Haaland",
               "Thiago"
             ]
@@ -350,25 +350,25 @@
         },
         {
           "rank": 11,
-          "manager": "Akash Mehta",
-          "team_name": "A Team",
-          "total_points": 487,
-          "gw_points": 59,
-          "is_me": true,
+          "manager": "Binoy Shah",
+          "team_name": "COYS",
+          "total_points": 702,
+          "gw_points": 41,
+          "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
-              "Raya",
-              "Bogle",
-              "Konsa",
-              "De Cuyper",
-              "Henderson",
-              "B.Fernandes",
+              "Verbruggen",
+              "Truffert",
+              "Mu\u00f1oz",
+              "Calafiori",
+              "Tavernier",
               "Gro\u00df",
-              "Mbeumo",
-              "Rudoni",
-              "Haaland",
-              "Calvert-Lewin"
+              "Wirtz",
+              "Barnes",
+              "Ayari",
+              "Calvert-Lewin",
+              "Haaland"
             ]
           }
         },
@@ -376,22 +376,22 @@
           "rank": 12,
           "manager": "Sneha Shah",
           "team_name": "Princess Kadhi",
-          "total_points": 472,
-          "gw_points": 63,
+          "total_points": 689,
+          "gw_points": 51,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Verbruggen",
-              "Tarkowski",
+              "Truffert",
               "Calafiori",
-              "Konsa",
-              "Rogers",
+              "Mu\u00f1oz",
+              "Barnes",
               "Tavernier",
               "Gro\u00df",
-              "Ndiaye",
-              "N.Jackson",
-              "Evanilson",
+              "Wirtz",
+              "Gomez",
+              "Calvert-Lewin",
               "Haaland"
             ]
           }
@@ -400,22 +400,22 @@
           "rank": 13,
           "manager": "Priya Shah",
           "team_name": "Greywings",
-          "total_points": 455,
-          "gw_points": 56,
+          "total_points": 672,
+          "gw_points": 51,
           "is_me": false,
           "squad": {
             "captain": "Haaland",
             "xi": [
               "Verbruggen",
-              "Konsa",
-              "Tarkowski",
               "Calafiori",
-              "Rogers",
+              "Truffert",
+              "Mu\u00f1oz",
+              "Barnes",
               "Tavernier",
               "Gro\u00df",
-              "Ndiaye",
+              "Wirtz",
+              "Gomez",
               "Calvert-Lewin",
-              "N.Jackson",
               "Haaland"
             ]
           }
@@ -424,23 +424,23 @@
           "rank": 14,
           "manager": "Kayaan Patel",
           "team_name": "K.F.C",
-          "total_points": 452,
-          "gw_points": 51,
+          "total_points": 654,
+          "gw_points": 39,
           "is_me": false,
           "squad": {
-            "captain": "Cherki",
+            "captain": "Vuskovic",
             "xi": [
               "Raya",
-              "Tarkowski",
-              "Calafiori",
-              "Ajayi",
-              "Maguire",
+              "De Cuyper",
+              "Vuskovic",
+              "Muharemovi\u0107",
+              "Barnes",
               "Cherki",
               "M.Sangar\u00e9",
               "B.Fernandes",
-              "Barnes",
-              "Thiago",
-              "Kostoulas"
+              "Wirtz",
+              "Isak",
+              "Evanilson"
             ]
           }
         }

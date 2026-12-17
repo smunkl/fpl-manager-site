@@ -1,13 +1,10 @@
 {
-  "last_updated": "2026-11-20T23:52:30.658354+00:00",
-  "gameweek": 11,
-  "deadline": "2026-11-21T11:00:00Z",
-  "has_changes": true,
+  "last_updated": "2026-12-17T17:11:09.206115+00:00",
+  "gameweek": 16,
+  "deadline": "2026-12-19T11:00:00Z",
+  "has_changes": false,
   "hits_taken": 0,
   "transfers": [],
-  "captain_change": {
-    "from": "Haaland",
-    "to": "Barry"
-  },
+  "captain_change": null,
   "vice_change": null
 }

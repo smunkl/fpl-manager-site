@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-11-20T23:52:22.786086+00:00",
-  "gameweek": 11,
-  "deadline": "2026-11-21T11:00:00Z",
-  "mode": "PREVIEW (daily, no changes submitted)",
-  "bank": 2.6,
-  "free_transfers": 0,
-  "total_projected_points": 55.7,
+  "last_updated": "2026-12-17T17:11:01.415373+00:00",
+  "gameweek": 16,
+  "deadline": "2026-12-19T11:00:00Z",
+  "mode": "LIVE",
+  "bank": 1.3,
+  "free_transfers": 3,
+  "total_projected_points": 56.5,
   "starting_xi": [
     {
-      "name": "Raya",
+      "name": "Verbruggen",
       "position": "GKP",
-      "team": "ARS",
-      "projected_points": 4.3,
+      "team": "BHA",
+      "projected_points": 3.6,
       "captain": false,
       "vice_captain": false
     },
@@ -19,15 +19,15 @@
       "name": "Bogle",
       "position": "DEF",
       "team": "LEE",
-      "projected_points": 3.2,
+      "projected_points": 2.7,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "Konsa",
+      "name": "Ajayi",
       "position": "DEF",
-      "team": "ARS",
-      "projected_points": 7.1,
+      "team": "HUL",
+      "projected_points": 4.1,
       "captain": false,
       "vice_captain": false
     },
@@ -35,15 +35,23 @@
       "name": "De Cuyper",
       "position": "DEF",
       "team": "BHA",
-      "projected_points": 3.9,
+      "projected_points": 2.8,
       "captain": false,
       "vice_captain": false
     },
     {
-      "name": "E.Le F\u00e9e",
+      "name": "Gibbs-White",
       "position": "MID",
-      "team": "SUN",
-      "projected_points": 6.1,
+      "team": "NFO",
+      "projected_points": 5.4,
+      "captain": false,
+      "vice_captain": false
+    },
+    {
+      "name": "Barnes",
+      "position": "MID",
+      "team": "NEW",
+      "projected_points": 6.2,
       "captain": false,
       "vice_captain": false
     },
@@ -51,23 +59,23 @@
       "name": "B.Fernandes",
       "position": "MID",
       "team": "MUN",
-      "projected_points": 4.3,
+      "projected_points": 5.4,
       "captain": false,
-      "vice_captain": false
+      "vice_captain": true
     },
     {
       "name": "Gro\u00df",
       "position": "MID",
       "team": "BHA",
-      "projected_points": 4.4,
+      "projected_points": 5.0,
       "captain": false,
-      "vice_captain": true
+      "vice_captain": false
     },
     {
       "name": "Rudoni",
       "position": "MID",
       "team": "COV",
-      "projected_points": 4.5,
+      "projected_points": 5.8,
       "captain": false,
       "vice_captain": false
     },
@@ -75,7 +83,7 @@
       "name": "Barry",
       "position": "FWD",
       "team": "EVE",
-      "projected_points": 7.2,
+      "projected_points": 4.1,
       "captain": false,
       "vice_captain": false
     },
@@ -83,34 +91,26 @@
       "name": "Haaland",
       "position": "FWD",
       "team": "MCI",
-      "projected_points": 8.1,
+      "projected_points": 11.4,
       "captain": true,
-      "vice_captain": false
-    },
-    {
-      "name": "Calvert-Lewin",
-      "position": "FWD",
-      "team": "LEE",
-      "projected_points": 2.6,
-      "captain": false,
       "vice_captain": false
     }
   ],
   "bench": [
     {
-      "name": "Verbruggen",
+      "name": "Raya",
       "position": "GKP",
-      "team": "BHA"
+      "team": "ARS"
     },
     {
-      "name": "Ajayi",
+      "name": "Calvert-Lewin",
+      "position": "FWD",
+      "team": "LEE"
+    },
+    {
+      "name": "Konsa",
       "position": "DEF",
-      "team": "HUL"
-    },
-    {
-      "name": "Mbeumo",
-      "position": "MID",
-      "team": "MUN"
+      "team": "ARS"
     },
     {
       "name": "Dasilva",
@@ -119,21 +119,6 @@
     }
   ],
   "recent_activity": [
-    {
-      "header": "GW5 - 2026-09-17T18:00:36.045094+00:00",
-      "details": [
-        "- Transfer: OUT Pedro Porro -> IN Bogle",
-        "  Pedro Porro: horizon 2.1 pts/5gw (form 1.0, fixture ease 10.4, set-piece 0.15)",
-        "  Bogle: horizon 10.8 pts/5gw (form 9.2, fixture ease 8.7, set-piece 0.00)",
-        "  Other options considered: Gvardiol (9.0), De Cuyper (9.0), Gu\u00e9hi (8.3)",
-        "- Transfer: OUT Ndiaye -> IN Gro\u00df",
-        "  Ndiaye: horizon 4.8 pts/5gw (form 3.2, fixture ease 11.9, set-piece 0.00)",
-        "  Gro\u00df: horizon 12.9 pts/5gw (form 8.2, fixture ease 8.5, set-piece 1.00)",
-        "  Other options considered: Tavernier (10.0), Schade (9.6), Stach (7.9)",
-        "- Lineup: benched N.Williams, started Bogle",
-        "- Captain: Gro\u00df, Vice: B.Fernandes"
-      ]
-    },
     {
       "header": "GW7 - 2026-10-17T00:13:42.715059+00:00",
       "details": [
@@ -198,6 +183,23 @@
         "  Other options considered: N.Jackson (12.3), McBurnie (10.8), Evanilson (10.7)",
         "- Lineup: benched Mbeumo, started Barry",
         "- Captain: Barry, Vice: Gro\u00df"
+      ]
+    },
+    {
+      "header": "GW16 - 2026-12-17T17:11:01.413063+00:00",
+      "details": [
+        "- Transfer: OUT E.Le F\u00e9e -> IN Barnes",
+        "  E.Le F\u00e9e: horizon 0.0 pts/5gw (form 0.8, fixture ease 11.6, set-piece 0.85)",
+        "  Barnes: horizon 13.7 pts/5gw (form 7.2, fixture ease 9.4, set-piece 0.75)",
+        "  Other options considered: Gibbs-White (14.1), Szoboszlai (13.0), Wirtz (11.9)",
+        "- Transfer: OUT Mbeumo -> IN Gibbs-White",
+        "  Mbeumo: horizon 8.9 pts/5gw (form 2.8, fixture ease 10.1, set-piece 0.25)",
+        "  Gibbs-White: horizon 14.1 pts/5gw (form 5.6, fixture ease 11.7, set-piece 0.90)",
+        "  Other options considered: Barnes (13.7), Szoboszlai (13.0), Wirtz (11.9)",
+        "- Lineup: benched Raya, started Gibbs-White",
+        "- Lineup: benched Calvert-Lewin, started Verbruggen",
+        "- Lineup: benched Konsa, started Ajayi",
+        "- Captain: Haaland, Vice: B.Fernandes"
       ]
     }
   ]

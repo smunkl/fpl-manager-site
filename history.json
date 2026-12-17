@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-20T23:52:24.652017+00:00",
+  "last_updated": "2026-12-17T17:11:03.814369+00:00",
   "gameweeks": [
     {
       "gw": 1,
@@ -188,6 +188,64 @@
         "  Other options considered: N.Jackson (12.3), McBurnie (10.8), Evanilson (10.7)",
         "- Lineup: benched Mbeumo, started Barry",
         "- Captain: Barry, Vice: Gro\u00df"
+      ],
+      "actual_points": 41,
+      "points_on_bench": 9,
+      "hit_cost": 0,
+      "overall_rank": 7977848
+    },
+    {
+      "gw": 12,
+      "date": null,
+      "actions": [],
+      "actual_points": 46,
+      "points_on_bench": 6,
+      "hit_cost": 0,
+      "overall_rank": 7857273
+    },
+    {
+      "gw": 13,
+      "date": null,
+      "actions": [],
+      "actual_points": 52,
+      "points_on_bench": 10,
+      "hit_cost": 0,
+      "overall_rank": 7482997
+    },
+    {
+      "gw": 14,
+      "date": null,
+      "actions": [],
+      "actual_points": 82,
+      "points_on_bench": 12,
+      "hit_cost": 0,
+      "overall_rank": 6166229
+    },
+    {
+      "gw": 15,
+      "date": null,
+      "actions": [],
+      "actual_points": 56,
+      "points_on_bench": 3,
+      "hit_cost": 0,
+      "overall_rank": 6125377
+    },
+    {
+      "gw": 16,
+      "date": "2026-12-17T17:11:01.413063+00:00",
+      "actions": [
+        "- Transfer: OUT E.Le F\u00e9e -> IN Barnes",
+        "  E.Le F\u00e9e: horizon 0.0 pts/5gw (form 0.8, fixture ease 11.6, set-piece 0.85)",
+        "  Barnes: horizon 13.7 pts/5gw (form 7.2, fixture ease 9.4, set-piece 0.75)",
+        "  Other options considered: Gibbs-White (14.1), Szoboszlai (13.0), Wirtz (11.9)",
+        "- Transfer: OUT Mbeumo -> IN Gibbs-White",
+        "  Mbeumo: horizon 8.9 pts/5gw (form 2.8, fixture ease 10.1, set-piece 0.25)",
+        "  Gibbs-White: horizon 14.1 pts/5gw (form 5.6, fixture ease 11.7, set-piece 0.90)",
+        "  Other options considered: Barnes (13.7), Szoboszlai (13.0), Wirtz (11.9)",
+        "- Lineup: benched Raya, started Gibbs-White",
+        "- Lineup: benched Calvert-Lewin, started Verbruggen",
+        "- Lineup: benched Konsa, started Ajayi",
+        "- Captain: Haaland, Vice: B.Fernandes"
       ]
     }
   ]
